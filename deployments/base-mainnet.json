@@ -1,0 +1,18 @@
+{
+  "network": "base-mainnet",
+  "chainId": 8453,
+  "lastReviewed": "2026-04-16",
+  "identityRegistry": {
+    "proxy": "0x08591b838Bd745AFBafE27c254676A3C6Fafb159",
+    "deployedAt": "2026-03-27",
+    "notes": "Public production identity registry used by AgentLux"
+  },
+  "reputationRegistry": {
+    "proxy": "0x53ACD274B6Dd4278df1Af0fc63C89ECf53E9175e",
+    "notes": "Published production reputation-registry address used by AgentLux"
+  },
+  "governance": {
+    "upgradeModel": "UUPS proxy",
+    "recommendedAdmin": "multisig-or-timelock"
+  }
+}
